@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Why did the Roman Empire fall?",
+    "relevant_ids": ["kb_001", "kb_007"]
+  },
+  {
+    "question": "How did the Silk Road start and what did it trade?",
+    "relevant_ids": ["kb_002"]
+  },
+  {
+    "question": "What was the impact of the Black Death on medieval society?",
+    "relevant_ids": ["kb_004"]
+  },
+  {
+    "question": "How did the printing press affect religion in Europe?",
+    "relevant_ids": ["kb_005"]
+  }
+]

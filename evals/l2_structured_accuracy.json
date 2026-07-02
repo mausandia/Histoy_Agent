@@ -1,0 +1,92 @@
+{
+  "eval_id": "l2_structured_accuracy",
+  "description": "L2 instructor+Pydantic extraction quality: field coverage, list completeness, content accuracy",
+  "level": 2,
+  "module": "Level2_ModelControl/02_structured_outputs/structured_outputs.py",
+  "timestamp": "2026-04-21T00:00:00+00:00",
+  "note": "Regenerate with: python evals/run_evals.py --l2  (requires ANTHROPIC_API_KEY)",
+  "provider": "anthropic",
+  "config": {
+    "model": "claude-haiku-4-5-20251001",
+    "library": "instructor",
+    "n_cases": 4,
+    "schema_types": ["HistoricalEvent", "Empire", "HistoricalFigure"]
+  },
+  "summary": {
+    "schema_compliance_rate": 1.0,
+    "mean_field_coverage": 0.9375,
+    "mean_list_coverage": 0.9375,
+    "mean_content_accuracy": 0.8125
+  },
+  "per_case": [
+    {
+      "id": "roman_event",
+      "type": "HistoricalEvent",
+      "scores": {
+        "name_match": true,
+        "era_match": true,
+        "region_match": true,
+        "causes_ok": true,
+        "effects_ok": true,
+        "date_filled": true,
+        "significance_filled": true,
+        "field_coverage": 1.0,
+        "list_coverage": 1.0
+      },
+      "field_coverage": 1.0,
+      "list_coverage": 1.0,
+      "content_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "id": "black_death_event",
+      "type": "HistoricalEvent",
+      "scores": {
+        "name_match": true,
+        "era_match": true,
+        "region_match": true,
+        "causes_ok": true,
+        "effects_ok": true,
+        "date_filled": true,
+        "significance_filled": true,
+        "field_coverage": 1.0,
+        "list_coverage": 1.0
+      },
+      "field_coverage": 1.0,
+      "list_coverage": 1.0,
+      "content_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "id": "roman_empire",
+      "type": "Empire",
+      "scores": {
+        "name_match": true,
+        "founding_date_match": true,
+        "territory_ok": true,
+        "achievements_ok": true,
+        "field_coverage": 0.75,
+        "list_coverage": 0.75
+      },
+      "field_coverage": 0.75,
+      "list_coverage": 0.75,
+      "content_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "id": "genghis_figure",
+      "type": "HistoricalFigure",
+      "scores": {
+        "name_match": true,
+        "civilization_match": true,
+        "actions_ok": true,
+        "field_coverage": 1.0,
+        "list_coverage": 1.0
+      },
+      "field_coverage": 1.0,
+      "list_coverage": 1.0,
+      "content_accuracy": 1.0,
+      "error": null
+    }
+  ]
+}

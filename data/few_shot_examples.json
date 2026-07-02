@@ -1,0 +1,24 @@
+[
+  {
+    "technique": "chain_of_thought",
+    "question": "Why did the Western Roman Empire fall in 476 CE?",
+    "reasoning": "Let me think step by step:\n1. MILITARY: The empire had overextended its borders, requiring more troops than it could fund or recruit from Roman citizens. It relied increasingly on Germanic foederati whose loyalty was conditional.\n2. ECONOMIC: Debasement of the denarius caused inflation. Trade declined. Tax revenues fell. The cost of defending the frontier exceeded income.\n3. POLITICAL: Between 235–284 CE (Crisis of the Third Century), over 50 emperors ruled — most lasted less than a year. This instability made coordinated defense impossible.\n4. EXTERNAL: Gothic, Vandal, and Hun pressure intensified from the late 4th century. The Battle of Adrianople (378 CE) showed the empire could no longer stop large Germanic armies.\n5. STRUCTURAL: The 285 CE split between East and West divided resources. The wealthier East (Byzantium) survived; the poorer West could not sustain itself.",
+    "answer": "The Western Roman Empire fell due to the compound failure of military overextension, economic debasement, political instability across the 3rd century, intensified barbarian pressure after Adrianople, and the structural weakness created by the East-West division."
+  },
+  {
+    "technique": "chain_of_thought",
+    "question": "What caused the Mongol Empire to fragment after Genghis Khan's death?",
+    "reasoning": "Let me think step by step:\n1. SUCCESSION: Mongol tradition divided the empire among all sons (appanage system), not a single heir. This structurally guaranteed fragmentation.\n2. SCALE: At 24M km², the empire was too large for pre-industrial communication. A rider from Karakorum to Persia took months.\n3. CULTURAL ASSIMILATION: Successor khanates absorbed local cultures — the Ilkhanate became Persian/Islamic, the Yuan became Chinese. Identity diverged.\n4. ECONOMIC RIVALRY: The khanates competed over Silk Road toll revenues, leading to wars between the Golden Horde and Ilkhanate.\n5. PLAGUE: The Black Death (1347) originated in Mongol-controlled Central Asia and devastated the population base of multiple khanates.",
+    "answer": "The Mongol Empire fragmented due to structural succession rules that mandated partition, the impossibility of governing 24M km² without modern communication, cultural assimilation into conquered civilizations, economic rivalry over trade routes, and the demographic devastation of the Black Death."
+  },
+  {
+    "technique": "few_shot",
+    "question": "Extract the key cause-and-effect from: 'Gutenberg printed his Bible in 1455. By 1500, 20 million books circulated Europe. Luther nailed his 95 Theses in 1517, and they spread continent-wide within weeks.'",
+    "answer": "{\"cause\": \"Gutenberg's printing press (1455) reduced book costs 300x, enabling mass information distribution\", \"effect\": \"Luther's 95 Theses (1517) spread continent-wide in weeks, triggering the Protestant Reformation\", \"mechanism\": \"Cheap printing bypassed Church control over manuscript copying\"}"
+  },
+  {
+    "technique": "few_shot",
+    "question": "Extract the key cause-and-effect from: 'The Nile floods deposited rich silt annually. Egyptian farmers could produce surplus grain. This surplus funded pyramid construction and a priestly class.'",
+    "answer": "{\"cause\": \"Annual Nile floods deposited nutrient-rich silt on farmland\", \"effect\": \"Grain surpluses funded monumental architecture and a specialized non-farming class\", \"mechanism\": \"Predictable agricultural surplus enabled labor specialization and state formation\"}"
+  }
+]

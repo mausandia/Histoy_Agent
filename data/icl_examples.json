@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What caused the fall of the Western Roman Empire?",
+    "category": "collapse",
+    "region": "europe",
+    "era": "ancient",
+    "answer": "Military overextension, economic debasement of the denarius, political instability (50+ emperors in 50 years), Germanic tribal pressure, and the structural split between East and West that drained western resources.",
+    "reasoning": "The fall was multicausal: no single factor alone was decisive, but the compound failure of military, economic, and political systems made recovery impossible."
+  },
+  {
+    "question": "Why did the Han Dynasty collapse?",
+    "category": "collapse",
+    "region": "asia",
+    "era": "ancient",
+    "answer": "Peasant rebellions (Yellow Turban Revolt 184 CE), power struggles among regional warlords, economic exhaustion from military campaigns, and the breakdown of central authority over provincial governors.",
+    "reasoning": "Like Rome, the Han collapse combined internal economic stress with political fragmentation and military overextension — a pattern repeated across many agrarian empires."
+  },
+  {
+    "question": "What were the causes of the French Revolution?",
+    "category": "revolution",
+    "region": "europe",
+    "era": "early_modern",
+    "answer": "Fiscal bankruptcy from wars (including funding the American Revolution), food shortages from poor harvests, Enlightenment ideas challenging absolute monarchy, a rigid tax system exempting nobility, and a weak Louis XVI unable to reform.",
+    "reasoning": "The revolution emerged from the convergence of structural fiscal crisis, ideological challenge from the Enlightenment, and immediate triggers of bread prices — theory meeting desperation."
+  },
+  {
+    "question": "How did the Mongol Empire expand so rapidly?",
+    "category": "expansion",
+    "region": "asia",
+    "era": "medieval",
+    "answer": "Superior cavalry tactics, psychological warfare (offering mercy to those who surrendered, utter destruction to those who resisted), meritocratic military promotions, advanced siege techniques learned from conquered engineers, and Genghis Khan's unification of rival steppe tribes.",
+    "reasoning": "Mongol expansion succeeded through combined military innovation, organizational excellence, and deliberate psychological strategy — not just numbers."
+  },
+  {
+    "question": "What was the significance of the printing press for European history?",
+    "category": "technology",
+    "region": "europe",
+    "era": "early_modern",
+    "answer": "Gutenberg's press (c.1440) reduced book production costs 300×, enabled mass literacy, made Luther's 95 Theses spread continent-wide within weeks, undermined Church monopoly on knowledge, and accelerated both the Protestant Reformation and Scientific Revolution.",
+    "reasoning": "The printing press was a force multiplier for ideas — it didn't create the Reformation, but it made it irreversible by enabling rapid, decentralized information spread."
+  },
+  {
+    "question": "Why did the Black Death have such a transformative social impact?",
+    "category": "pandemic",
+    "region": "europe",
+    "era": "medieval",
+    "answer": "Killing 30-60% of Europe's population created acute labor shortages, forcing landlords to pay higher wages. Peasant bargaining power increased, feudal obligations weakened, the Church's authority was questioned when prayer failed, and survivors inherited concentrated wealth.",
+    "reasoning": "Population collapse inverted economic power relations — scarcity of labor is the mechanism that turned a catastrophe into a social revolution."
+  },
+  {
+    "question": "What enabled the Islamic Golden Age?",
+    "category": "flourishing",
+    "region": "middle_east",
+    "era": "medieval",
+    "answer": "Abbasid caliphs funded massive translation projects bringing Greek, Persian, and Indian knowledge to Arabic. Baghdad's House of Wisdom became a research hub. Trade networks provided wealth. Theological acceptance of rational inquiry (ijtihad) enabled scientific investigation.",
+    "reasoning": "The Golden Age was institutional: the caliphs actively invested in knowledge as a form of power and legitimacy, creating the conditions for intellectual flourishing."
+  },
+  {
+    "question": "How did geography shape ancient Egyptian civilization?",
+    "category": "geography",
+    "region": "africa",
+    "era": "ancient",
+    "answer": "The Nile's annual floods deposited fertile silt, enabling reliable surplus agriculture. Desert on both sides provided natural defense. The river served as a highway for trade and communication. Predictable flooding created a calendar and priestly class to manage it.",
+    "reasoning": "Egypt's geography was almost uniquely favorable: natural protection + guaranteed fertility + internal communication = conditions for stable, long-lasting civilization."
+  },
+  {
+    "question": "What caused the collapse of the Bronze Age civilizations around 1200 BCE?",
+    "category": "collapse",
+    "region": "mediterranean",
+    "era": "ancient",
+    "answer": "The Sea Peoples' raids disrupted trade networks. Drought caused crop failures across the Eastern Mediterranean. Internal rebellions weakened palace economies. The interconnected Bronze Age system was too fragile — when trade collapsed, civilizations depending on imported tin and copper for bronze could not sustain themselves.",
+    "reasoning": "The Bronze Age collapse is a systems failure: an interconnected network of interdependent civilizations collapsed together when multiple stressors hit simultaneously."
+  },
+  {
+    "question": "Why did the Ottoman Empire decline in the 18th-19th centuries?",
+    "category": "collapse",
+    "region": "middle_east",
+    "era": "modern",
+    "answer": "Military defeat against European powers revealed technological gap. Janissary corps resisted modernization. Tax revenues fell as provinces gained autonomy. European industrial revolution widened the economic and military gap. Nationalist movements fragmented the multi-ethnic empire.",
+    "reasoning": "Ottoman decline followed the classic pattern of a pre-industrial empire facing an industrializing challenger — the gap was structural, not just military."
+  },
+  {
+    "question": "What was the role of the Silk Road in spreading religion?",
+    "category": "trade",
+    "region": "asia",
+    "era": "ancient",
+    "answer": "Buddhism spread from India to China along Silk Road trade routes by the 1st century CE. Islam spread to Central Asia and Southeast Asia via Muslim merchants by the 8th century. Nestorian Christianity reached China by 635 CE. Merchants carried texts, monks traveled with caravans, and oasis cities became religious mixing points.",
+    "reasoning": "The Silk Road was a vector for ideas, not just goods — wherever traders went, their belief systems followed, making commerce the primary mechanism of religious diffusion."
+  },
+  {
+    "question": "How did the Industrial Revolution change warfare?",
+    "category": "technology",
+    "region": "europe",
+    "era": "modern",
+    "answer": "Railways enabled rapid troop mobilization over continental distances. Telegraphs enabled real-time command coordination. Mass production of rifles and artillery standardized weapons. Steamships projected power globally. The Civil War and Franco-Prussian War demonstrated industrial-scale killing capacity.",
+    "reasoning": "Industrial warfare amplified both the scale and lethality of conflict — logistics became as decisive as tactics, and industrial capacity determined which side could sustain longer campaigns."
+  },
+  {
+    "question": "What caused the Antonine Plague's impact on the Roman Empire?",
+    "category": "pandemic",
+    "region": "europe",
+    "era": "ancient",
+    "answer": "The plague (165-180 CE, likely smallpox) killed 5-10 million people, including Emperor Marcus Aurelius's co-emperor Lucius Verus. It reduced the tax base, depleted army ranks, destabilized border defenses, and contributed to the Crisis of the Third Century that followed.",
+    "reasoning": "The Antonine Plague is significant less for its immediate death toll than for how it exposed the fragility of Roman systems — reducing the empire's capacity to maintain the Pax Romana permanently."
+  },
+  {
+    "question": "Why did Alexander the Great's empire fragment so quickly after his death?",
+    "category": "collapse",
+    "region": "mediterranean",
+    "era": "ancient",
+    "answer": "Alexander died at 32 without a named adult heir. His generals (Diadochi) had no loyalty to each other. The empire was too large and culturally diverse for unified rule. Macedonian tradition had no established succession mechanism. 40 years of wars between successors (Wars of the Diadochi) confirmed fragmentation was structural.",
+    "reasoning": "Conquest empires built around a single charismatic leader are inherently fragile — the empire was Alexander, and without him, the diverse regions had no shared identity to hold them together."
+  },
+  {
+    "question": "What were the long-term effects of the Crusades on East-West relations?",
+    "category": "conflict",
+    "region": "mediterranean",
+    "era": "medieval",
+    "answer": "The Crusades reopened Mediterranean trade routes benefiting Italian city-states. They introduced Europeans to Arabic mathematics, medicine, and philosophy. The sack of Constantinople (1204) permanently damaged Byzantine-Western Christian relations. They hardened Muslim-Christian religious identities and left a legacy of mutual suspicion that persists.",
+    "reasoning": "The Crusades had paradoxical effects: they stimulated European economic and intellectual development while deepening religious and cultural divisions that shaped centuries of subsequent history."
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "name": "search_history",
+    "description": "Search the Universal History knowledge base using semantic similarity. Returns the most relevant historical facts for a query.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Natural language search query about a historical topic, event, or civilization"
+        },
+        "top_k": {
+          "type": "integer",
+          "description": "Number of results to return (1-5)",
+          "default": 3
+        }
+      },
+      "required": ["query"]
+    }
+  },
+  {
+    "name": "get_empire_timeline",
+    "description": "Returns the founding date, peak, and collapse of a named empire, plus key events in chronological order.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "empire_name": {
+          "type": "string",
+          "description": "Name of the empire, e.g. 'Roman Empire', 'Mongol Empire', 'Ottoman Empire'"
+        }
+      },
+      "required": ["empire_name"]
+    }
+  },
+  {
+    "name": "calculate_time_span",
+    "description": "Calculates the number of years between two historical dates and identifies what other major events occurred in that interval.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "start_date": {
+          "type": "string",
+          "description": "Start date in format '476 CE' or '3200 BCE'"
+        },
+        "end_date": {
+          "type": "string",
+          "description": "End date in format '476 CE' or '3200 BCE'"
+        }
+      },
+      "required": ["start_date", "end_date"]
+    }
+  },
+  {
+    "name": "compare_civilizations",
+    "description": "Compares two civilizations across governance, economy, military, culture, and legacy dimensions.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "civilization_a": {
+          "type": "string",
+          "description": "Name of the first civilization"
+        },
+        "civilization_b": {
+          "type": "string",
+          "description": "Name of the second civilization"
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Dimensions to compare: governance, economy, military, culture, legacy",
+          "default": ["governance", "economy", "military"]
+        }
+      },
+      "required": ["civilization_a", "civilization_b"]
+    }
+  },
+  {
+    "name": "get_causality_chain",
+    "description": "Traces the causal chain from a trigger event to a historical outcome, listing intermediate steps.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "description": "The triggering event, e.g. 'assassination of Julius Caesar'"
+        },
+        "outcome": {
+          "type": "string",
+          "description": "The final historical outcome, e.g. 'establishment of the Roman Empire'"
+        }
+      },
+      "required": ["trigger", "outcome"]
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {"name": "Fall of Western Rome",              "year": "476 CE",  "description": "The Western Roman Empire collapsed under pressure from Germanic tribes, internal decay, and economic crisis."},
+  {"name": "Collapse of Han Dynasty",           "year": "220 CE",  "description": "The Han Dynasty fell after prolonged civil war, peasant rebellions, and economic collapse from overextension."},
+  {"name": "Fall of Constantinople",            "year": "1453 CE", "description": "Ottoman forces ended the Byzantine Empire, destroying the last remnant of Rome's eastern half."},
+  {"name": "Mongol sack of Baghdad",            "year": "1258 CE", "description": "The Abbasid Caliphate was destroyed by Mongol invasion, ending the Islamic Golden Age."},
+  {"name": "Black Death in Europe",             "year": "1347 CE", "description": "Bubonic plague killed one-third of Europe's population, reshaping society and the economy."},
+  {"name": "Antonine Plague in Rome",           "year": "165 CE",  "description": "A pandemic during the Roman Empire killed millions and weakened the Pax Romana period."},
+  {"name": "American Revolution",               "year": "1776 CE", "description": "Thirteen colonies declared independence from British colonial rule, establishing a democratic republic."},
+  {"name": "French Revolution",                 "year": "1789 CE", "description": "Popular uprising overthrew the French monarchy, establishing revolutionary ideals of liberty and equality."},
+  {"name": "Haitian Revolution",                "year": "1791 CE", "description": "Enslaved people in Saint-Domingue revolted against French colonial rule, founding Haiti as a free republic."},
+  {"name": "Persian invasion of Greece",        "year": "480 BCE", "description": "Xerxes led a massive Persian army into Greece, forcing Athenians to evacuate before the naval battle of Salamis."},
+  {"name": "Mongol invasion of Eastern Europe", "year": "1241 CE", "description": "Mongol forces devastated Poland and Hungary, threatening the entire European continent."},
+  {"name": "Napoleon's invasion of Russia",     "year": "1812 CE", "description": "French Grande Armée advanced to Moscow but was destroyed by winter and Russian scorched-earth tactics."},
+  {"name": "Silk Road opening",                 "year": "130 BCE", "description": "Han China established trade routes to Central Asia and the Mediterranean, connecting civilizations."},
+  {"name": "Age of Exploration",                "year": "1492 CE", "description": "European powers began maritime exploration, connecting the Old and New Worlds and enabling global trade."},
+  {"name": "Invention of printing press",       "year": "1440 CE", "description": "Gutenberg's movable type revolutionized information distribution across Europe."},
+  {"name": "Islamic Golden Age",                "year": "750 CE",  "description": "The Abbasid Caliphate fostered science, mathematics, and philosophy, preserving Greek knowledge."}
+]

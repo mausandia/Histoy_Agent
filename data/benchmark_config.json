@@ -1,0 +1,14 @@
+{
+  "questions": [
+    "What were the main causes of the fall of the Western Roman Empire?",
+    "How did the Silk Road influence cultural exchange between civilizations?",
+    "Compare the governance systems of Ancient Athens and the Roman Republic.",
+    "What role did geography play in the rise of ancient river civilizations?",
+    "How did the printing press change the flow of information in medieval Europe?"
+  ],
+  "models": [
+    {"provider": "ollama",    "model": "llama3.2:3b"},
+    {"provider": "ollama",    "model": "llama3.2:8b"},
+    {"provider": "anthropic", "model": "claude-haiku-4-5-20251001"}
+  ]
+}

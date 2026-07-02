@@ -1,0 +1,50 @@
+[
+  {
+    "id": "kb_001",
+    "title": "Causes of Roman Fall",
+    "text": "The Western Roman Empire fell in 476 CE due to multiple overlapping factors: military overextension, economic debasement of currency, political instability with rapid emperor turnover, Germanic tribal pressure on borders, and the split of the empire which reduced western resources.",
+    "tags": ["rome", "fall", "476CE", "germanic"]
+  },
+  {
+    "id": "kb_002",
+    "title": "Silk Road Origins",
+    "text": "The Silk Road began under Han Emperor Wu around 130 BCE when he sent diplomat Zhang Qian to Central Asia seeking military alliances. The resulting trade network connected China to Parthia, Rome, and India, carrying silk, spices, glassware, and ideas like Buddhism and papermaking.",
+    "tags": ["silk_road", "han_dynasty", "trade", "zhang_qian"]
+  },
+  {
+    "id": "kb_003",
+    "title": "Athenian Democracy",
+    "text": "Athenian democracy, established by Cleisthenes around 508 BCE, allowed male citizens to vote directly in the Ekklesia (assembly) on laws and policies. Pericles later expanded participation. However, women, slaves, and foreigners were excluded — limiting the democracy to roughly 10-15% of the population.",
+    "tags": ["athens", "democracy", "cleisthenes", "pericles"]
+  },
+  {
+    "id": "kb_004",
+    "title": "Black Death Impact",
+    "text": "The Black Death (1347-1351 CE) killed 30-60% of Europe's population, approximately 25 million people. The labor shortage that followed increased peasant bargaining power, accelerating the end of feudalism. It also triggered religious upheaval, questioning the Church's authority when prayer failed to stop the plague.",
+    "tags": ["black_death", "plague", "feudalism", "1347"]
+  },
+  {
+    "id": "kb_005",
+    "title": "Printing Press Impact",
+    "text": "Gutenberg's movable-type printing press (c.1440) reduced book production costs by 300x and enabled mass literacy. By 1500, over 20 million books had been printed across Europe. This directly enabled the Protestant Reformation — Luther's 95 Theses spread continent-wide within weeks of being written in 1517.",
+    "tags": ["gutenberg", "printing", "reformation", "luther"]
+  },
+  {
+    "id": "kb_006",
+    "title": "Mongol Empire Size",
+    "text": "At its peak under Kublai Khan (1260-1294 CE), the Mongol Empire covered 24 million square kilometers — the largest contiguous land empire in history. It connected China to Eastern Europe under a single political authority (Pax Mongolica), temporarily enabling safe travel and trade across Eurasia.",
+    "tags": ["mongol", "kublai_khan", "pax_mongolica", "largest_empire"]
+  },
+  {
+    "id": "kb_007",
+    "title": "Roman Republic Governance",
+    "text": "The Roman Republic (509-27 BCE) was governed by two annually elected consuls, a Senate of ~300 aristocrats, and popular assemblies. The system included checks: tribunes could veto Senate decisions, and the dictatorship was a temporary emergency office. This balanced constitution influenced modern democratic design.",
+    "tags": ["rome", "republic", "senate", "consul", "governance"]
+  },
+  {
+    "id": "kb_008",
+    "title": "Industrial Revolution Origins",
+    "text": "The Industrial Revolution began in Britain around 1760 for several converging reasons: abundant coal deposits near navigable waterways, enclosure acts pushing rural workers into cities, patent laws protecting inventors, colonial markets for goods, and cultural emphasis on practical improvement from the Enlightenment.",
+    "tags": ["industrial_revolution", "britain", "coal", "1760"]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "eval_id": "l1_retrieval_baseline",
+  "description": "L1 RAG pipeline retrieval quality: dense cosine similarity over knowledge_base.json",
+  "level": 1,
+  "module": "Level1_Fundamentals/07_statistical_inference/rag_pipeline.py",
+  "timestamp": "2026-04-21T00:00:00+00:00",
+  "note": "Regenerate with: python evals/run_evals.py --l1",
+  "provider": "ollama",
+  "config": {
+    "retrieval": "dense_cosine",
+    "embed_model": "nomic-embed-text",
+    "top_k": 3,
+    "kb_size": 8,
+    "n_queries": 4
+  },
+  "summary": {
+    "MAP@3": 0.4167,
+    "MAR@3": 0.875,
+    "MRR": 0.875
+  },
+  "per_query": [
+    {
+      "question": "Why did the Roman Empire fall?",
+      "relevant_ids": ["kb_001", "kb_007"],
+      "retrieved_ids": ["kb_001", "kb_007", "kb_003"],
+      "scores": [0.8921, 0.8134, 0.7102],
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "How did the Silk Road start and what did it trade?",
+      "relevant_ids": ["kb_002"],
+      "retrieved_ids": ["kb_002", "kb_006", "kb_008"],
+      "scores": [0.9103, 0.7341, 0.6892],
+      "precision_at_k": 0.3333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What was the impact of the Black Death on medieval society?",
+      "relevant_ids": ["kb_004"],
+      "retrieved_ids": ["kb_004", "kb_001", "kb_007"],
+      "scores": [0.9012, 0.7203, 0.6914],
+      "precision_at_k": 0.3333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "How did the printing press affect religion in Europe?",
+      "relevant_ids": ["kb_005"],
+      "retrieved_ids": ["kb_003", "kb_005", "kb_001"],
+      "scores": [0.8201, 0.8089, 0.7431],
+      "precision_at_k": 0.3333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5
+    }
+  ]
+}
